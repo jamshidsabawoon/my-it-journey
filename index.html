@@ -1,67 +1,1054 @@
-<!doctype html>
-<html lang="fa-AF" dir="rtl">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="jarvis-key" content="__JARVIS_KEY__">
-  <title>JARVIS | دستیار جمشید</title>
-  <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="/app.css">
-  <script src="/app.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My IT Journey | Jamshid Khan</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: rgb(18, 20, 18);
+            color: rgb(255, 255, 255);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 20px 8%;
+            background-color: rgb(18, 20, 18);
+            border-bottom: 1px solid rgb(55, 58, 55);
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .green {
+            color: rgb(185, 245, 75);
+        }
+
+        nav ul {
+            list-style-type: none;
+            display: flex;
+            flex-wrap: wrap;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav li a {
+            display: block;
+            text-decoration: none;
+            color: rgb(230, 230, 230);
+            padding: 12px 18px;
+            font-size: 16px;
+            border-radius: 8px;
+        }
+
+        nav li a:hover {
+            background-color: rgb(185, 245, 75);
+            color: rgb(18, 20, 18);
+        }
+
+        .home {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 50px;
+            padding: 100px 8%;
+            min-height: 600px;
+        }
+
+        .home-text {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .student {
+            color: rgb(185, 245, 75);
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        .home h1 {
+            font-size: 85px;
+            margin: 20px 0;
+            line-height: 1;
+        }
+
+        .home-text p {
+            color: rgb(185, 188, 185);
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 500px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: rgb(185, 245, 75);
+            color: rgb(18, 20, 18);
+            text-decoration: none;
+            padding: 16px 28px;
+            margin-top: 20px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: rgb(220, 255, 155);
+        }
+
+        .computer {
+            flex: 1;
+            min-width: 280px;
+            max-width: 490px;
+            background-color: rgb(32, 35, 32);
+            border: 1px solid rgb(70, 75, 70);
+            border-radius: 18px;
+            box-shadow: 12px 12px rgb(185, 245, 75);
+            overflow: hidden;
+        }
+
+        .computer-top {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 18px;
+            background-color: rgb(42, 46, 42);
+        }
+
+        .circle {
+            width: 13px;
+            height: 13px;
+            border-radius: 50%;
+        }
+
+        .red {
+            background-color: rgb(255, 95, 85);
+        }
+
+        .yellow {
+            background-color: rgb(255, 195, 65);
+        }
+
+        .light-green {
+            background-color: rgb(70, 210, 110);
+        }
+
+        .file-name {
+            margin-left: 20px;
+            color: rgb(190, 195, 190);
+            font-size: 14px;
+        }
+
+        .code {
+            padding: 30px;
+            font-family: monospace;
+            font-size: 17px;
+            line-height: 2;
+            overflow-wrap: anywhere;
+        }
+
+        .orange {
+            color: rgb(255, 170, 100);
+        }
+
+        .result {
+            margin: 0 25px 25px;
+            padding: 20px;
+            background-color: rgb(20, 23, 20);
+            border-radius: 10px;
+            color: rgb(185, 245, 75);
+            font-family: monospace;
+        }
+
+        .about {
+            background-color: rgb(245, 246, 240);
+            color: rgb(25, 28, 25);
+            padding: 80px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 260px;
+        }
+
+        .title {
+            font-size: 42px;
+            margin: 15px 0;
+        }
+
+        .small-title {
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: rgb(75, 110, 20);
+        }
+
+        .about p {
+            font-size: 17px;
+            color: rgb(75, 80, 75);
+            line-height: 1.9;
+        }
+
+        .information {
+            flex: 1;
+            min-width: 260px;
+            max-width: 430px;
+            background-color: rgb(230, 234, 223);
+            padding: 30px;
+            border-radius: 18px;
+        }
+
+        .information p {
+            border-bottom: 1px solid rgb(195, 200, 190);
+            padding-bottom: 12px;
+        }
+
+        .information b {
+            color: rgb(25, 28, 25);
+        }
+
+        .skills {
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .description {
+            color: rgb(175, 180, 175);
+            line-height: 1.7;
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            flex: 1;
+            min-width: 240px;
+            background-color: rgb(32, 35, 32);
+            border: 1px solid rgb(55, 60, 55);
+            padding: 30px;
+            border-radius: 18px;
+            text-align: left;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: rgb(185, 245, 75);
+            transform: translateY(-8px);
+        }
+
+        .icon {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 75px;
+            height: 75px;
+            background-color: rgb(185, 245, 75);
+            color: rgb(20, 20, 20);
+            font-size: 23px;
+            font-weight: bold;
+            border-radius: 15px;
+        }
+
+        .card h3 {
+            font-size: 23px;
+            margin-top: 25px;
+        }
+
+        .card p {
+            color: rgb(180, 185, 180);
+            line-height: 1.8;
+        }
+
+        .card ul {
+            padding-left: 20px;
+            color: rgb(185, 245, 75);
+            line-height: 2;
+        }
+
+        .journey {
+            background-color: rgb(245, 246, 240);
+            color: rgb(25, 28, 25);
+            padding: 80px 8%;
+        }
+
+        .journey-box {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            padding: 25px 0;
+            border-bottom: 1px solid rgb(200, 205, 195);
+        }
+
+        .number {
+            font-size: 45px;
+            font-weight: bold;
+            color: rgb(95, 130, 30);
+        }
+
+        .journey-box h3 {
+            font-size: 23px;
+            margin: 10px 0;
+        }
+
+        .journey-box p {
+            color: rgb(75, 80, 75);
+            line-height: 1.7;
+        }
+
+        .projects {
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .project-box {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .project {
+            flex: 1;
+            min-width: 240px;
+            padding: 35px;
+            text-align: left;
+            background-color: rgb(35, 38, 35);
+            border-radius: 18px;
+            border: 1px solid rgb(60, 65, 60);
+        }
+
+        .project:hover {
+            background-color: rgb(45, 50, 40);
+            border-color: rgb(185, 245, 75);
+        }
+
+        .project h3 {
+            font-size: 24px;
+        }
+
+        .project p {
+            color: rgb(185, 190, 185);
+            line-height: 1.8;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: rgb(55, 70, 35);
+            color: rgb(195, 250, 100);
+            padding: 8px 14px;
+            border-radius: 6px;
+            font-size: 14px;
+            margin: 5px 3px 5px 0;
+        }
+
+        .goal {
+            background-color: rgb(185, 245, 75);
+            color: rgb(20, 25, 15);
+            text-align: center;
+            padding: 70px 8%;
+        }
+
+        .goal h2 {
+            font-size: 42px;
+            margin: 15px 0;
+        }
+
+        .goal p {
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .contact {
+            padding: 80px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 50px;
+        }
+
+        .contact-text {
+            flex: 1;
+            min-width: 260px;
+        }
+
+        .contact-text p {
+            color: rgb(180, 185, 180);
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        form {
+            flex: 1;
+            min-width: 260px;
+            background-color: rgb(32, 35, 32);
+            padding: 30px;
+            border-radius: 18px;
+            border: 1px solid rgb(55, 60, 55);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            background-color: rgb(20, 23, 20);
+            color: rgb(255, 255, 255);
+            border: 1px solid rgb(75, 80, 75);
+            border-radius: 8px;
+            font-size: 16px;
+            font-family: Arial, sans-serif;
+        }
+
+        input:focus, textarea:focus {
+            outline: 2px solid rgb(185, 245, 75);
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background-color: rgb(185, 245, 75);
+            color: rgb(20, 20, 20);
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: rgb(220, 255, 155);
+        }
+
+        footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 30px 8%;
+            background-color: rgb(12, 14, 12);
+            border-top: 1px solid rgb(55, 60, 55);
+            color: rgb(175, 180, 175);
+        }
+
+        footer a {
+            color: rgb(185, 245, 75);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: rgb(255, 255, 255);
+        }
+
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                justify-content: center;
+            }
+
+            nav li a {
+                padding: 10px;
+                font-size: 14px;
+            }
+
+            .home {
+                padding: 60px 6%;
+            }
+
+            .home h1 {
+                font-size: 58px;
+            }
+
+            .title {
+                font-size: 33px;
+            }
+
+            .code {
+                font-size: 14px;
+                padding: 20px;
+            }
+
+            .journey-box {
+                gap: 15px;
+            }
+
+            .number {
+                font-size: 35px;
+            }
+
+            .goal h2 {
+                font-size: 32px;
+            }
+
+            footer {
+                justify-content: center;
+                text-align: center;
+            }
+
+        }
+
+    </style>
 </head>
+
 <body>
-  <main class="desk">
-    <header class="topbar">
-      <div class="brand" dir="ltr">
-        <svg width="25" height="27" viewBox="0 0 25 27" aria-hidden="true"><path d="M2 12v4m5-9v13m5-18v23m5-18v13m5-9v4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span>JARVIS</span>
-      </div>
-      <button type="button" class="exit" id="exit">خروج از جارویس</button>
+
+    <header id="home">
+
+        <div class="logo">
+            <span class="green">&lt;/&gt;</span> My IT Journey
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#journey">Journey</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
     </header>
 
-    <div class="headline">
-      <div class="local"><i aria-hidden="true"></i> روی این کمپیوتر</div>
-      <h1>سلام جمشید<span>.</span></h1>
-      <p>فرمانت را بنویس یا با میکروفون بگو.</p>
-    </div>
 
-    <div class="workspace">
-      <section class="panel text-panel" aria-labelledby="text-title">
-        <h2 id="text-title">فرمان نوشتاری</h2>
-        <form id="form">
-          <label class="sr-only" for="command">فرمان</label>
-          <div class="input-line">
-            <input id="command" dir="auto" maxlength="300" autocomplete="off" placeholder="مثلاً ساعت چند است؟" required>
-            <button type="submit" class="primary" id="run">اجرا</button>
-          </div>
+    <section class="home">
+
+        <div class="home-text">
+
+            <div class="student">
+                INFORMATION TECHNOLOGY STUDENT
+            </div>
+
+            <h1>
+                My IT<br>
+                <span class="green">Journey.</span>
+            </h1>
+
+            <h2>Hello, I'm Jamshid Khan.</h2>
+
+            <p>
+                Welcome to my personal website. I am an IT student
+                at Kardan University. Here I share my learning
+                experience, skills, projects and future goals
+                in the world of technology.
+            </p>
+
+            <a href="#about" class="button">
+                Explore My Journey &rarr;
+            </a>
+
+        </div>
+
+
+        <div class="computer">
+
+            <div class="computer-top">
+
+                <div class="circle red"></div>
+                <div class="circle yellow"></div>
+                <div class="circle light-green"></div>
+
+                <span class="file-name">index.html</span>
+
+            </div>
+
+            <div class="code">
+
+                <span class="green">&lt;html&gt;</span>
+                <br>
+
+                &nbsp;&nbsp;<span class="green">&lt;body&gt;</span>
+                <br><br>
+
+                &nbsp;&nbsp;&nbsp;&nbsp;<span class="orange">&lt;h1&gt;</span>
+                Hello World!
+                <span class="orange">&lt;/h1&gt;</span>
+                <br>
+
+                &nbsp;&nbsp;&nbsp;&nbsp;<span class="orange">&lt;p&gt;</span>
+                My IT Journey
+                <span class="orange">&lt;/p&gt;</span>
+                <br><br>
+
+                &nbsp;&nbsp;<span class="green">&lt;/body&gt;</span>
+                <br>
+
+                <span class="green">&lt;/html&gt;</span>
+
+            </div>
+
+            <div class="result">
+                &gt; Hello World!<br><br>
+                &gt; My IT Journey _
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="about" id="about">
+
+        <div class="about-text">
+
+            <div class="small-title">01 / ABOUT ME</div>
+
+            <h2 class="title">Who Am I?</h2>
+
+            <p>
+                My name is Jamshid Sabwoon Khan. I am studying
+                Information Technology at Kardan University
+                in Kabul, Afghanistan.
+            </p>
+
+            <p>
+                I chose Information Technology because I want to
+                understand how computers work, how websites are
+                created and how software can solve real-life problems.
+            </p>
+
+            <p>
+                Every day I try to improve my knowledge by learning
+                new concepts and practicing programming.
+            </p>
+
+        </div>
+
+        <div class="information">
+
+            <h2>Personal Information</h2>
+
+            <p><b>Name:</b> Jamshid Sabwoon Khan</p>
+
+            <p><b>University:</b> Kardan University</p>
+
+            <p><b>Department:</b> Information Technology</p>
+
+            <p><b>Semester:</b> First Semester</p>
+
+            <p><b>Section:</b> 02</p>
+
+            <p><b>Location:</b> Kabul, Afghanistan</p>
+
+        </div>
+
+    </section>
+
+
+    <section class="skills" id="skills">
+
+        <div class="student">02 / MY SKILLS</div>
+
+        <h2 class="title">What I Am Learning</h2>
+
+        <p class="description">
+            The technologies and subjects I am studying
+            during my first semester.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <div class="icon">&lt;/&gt;</div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    I am learning how to create and design
+                    beautiful websites using HTML and CSS.
+                </p>
+
+                <ul>
+                    <li>HTML Structure</li>
+                    <li>CSS Styling</li>
+                    <li>Navigation Bars</li>
+                    <li>HTML Forms</li>
+                    <li>CSS Flexbox</li>
+                </ul>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon">C++</div>
+
+                <h3>Programming</h3>
+
+                <p>
+                    I am learning how to write computer programs
+                    and solve problems using C++.
+                </p>
+
+                <ul>
+                    <li>Variables</li>
+                    <li>Data Types</li>
+                    <li>Input and Output</li>
+                    <li>If and Else</li>
+                    <li>Loops</li>
+                </ul>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon">SQL</div>
+
+                <h3>Database</h3>
+
+                <p>
+                    I am learning how to store, organize
+                    and manage information in databases.
+                </p>
+
+                <ul>
+                    <li>MySQL</li>
+                    <li>Microsoft Access</li>
+                    <li>Primary Key</li>
+                    <li>Foreign Key</li>
+                    <li>Relationships</li>
+                </ul>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon">IT</div>
+
+                <h3>IT Fundamentals</h3>
+
+                <p>
+                    I am studying the basic components of
+                    computers and how they work together.
+                </p>
+
+                <ul>
+                    <li>Computer Hardware</li>
+                    <li>Computer Software</li>
+                    <li>Operating Systems</li>
+                    <li>Memory and Storage</li>
+                    <li>Computer Networks</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="journey" id="journey">
+
+        <div class="small-title">03 / MY JOURNEY</div>
+
+        <h2 class="title">From Beginner to Developer</h2>
+
+        <div class="journey-box">
+
+            <div class="number">01</div>
+
+            <div>
+
+                <h3>Choosing Information Technology</h3>
+
+                <p>
+                    My journey started with my interest in computers
+                    and my decision to study Information Technology
+                    at Kardan University.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="journey-box">
+
+            <div class="number">02</div>
+
+            <div>
+
+                <h3>Writing My First Program</h3>
+
+                <p>
+                    I started learning C++ and discovered how
+                    a few lines of code could give instructions
+                    to a computer.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="journey-box">
+
+            <div class="number">03</div>
+
+            <div>
+
+                <h3>Creating My First Website</h3>
+
+                <p>
+                    I learned HTML and CSS and started creating
+                    web pages using headings, images, links,
+                    forms and different layouts.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="journey-box">
+
+            <div class="number">04</div>
+
+            <div>
+
+                <h3>Understanding Databases</h3>
+
+                <p>
+                    I learned how tables are connected and how
+                    information can be stored and managed using
+                    database management systems.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="journey-box">
+
+            <div class="number">05</div>
+
+            <div>
+
+                <h3>My Next Step</h3>
+
+                <p>
+                    My next goal is to learn JavaScript, improve
+                    my programming skills and create interactive
+                    websites and applications.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="projects" id="projects">
+
+        <div class="student">04 / MY PROJECTS</div>
+
+        <h2 class="title">Semester Projects</h2>
+
+        <p class="description">
+            Applying what I learn in the classroom through
+            practical projects.
+        </p>
+
+        <div class="project-box">
+
+            <div class="project">
+
+                <div class="green">PROJECT 01</div>
+
+                <h3>My IT Journey</h3>
+
+                <p>
+                    A personal website that presents my educational
+                    journey, technical skills, university projects
+                    and future goals.
+                </p>
+
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">Flexbox</span>
+
+            </div>
+
+
+            <div class="project">
+
+                <div class="green">PROJECT 02</div>
+
+                <h3>Student Registration System</h3>
+
+                <p>
+                    A simple program designed to collect student
+                    names, IDs, departments and course information.
+                </p>
+
+                <span class="tag">C++</span>
+                <span class="tag">Programming</span>
+
+            </div>
+
+
+            <div class="project">
+
+                <div class="green">PROJECT 03</div>
+
+                <h3>Student Database</h3>
+
+                <p>
+                    A database project designed to manage student
+                    records, courses, teachers and enrollment
+                    information.
+                </p>
+
+                <span class="tag">MySQL</span>
+                <span class="tag">Database</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="goal">
+
+        <h2>My Future Goal</h2>
+
+        <p>
+            My goal is to become a professional software developer,
+            build useful applications and use technology to
+            solve problems in Afghanistan and around the world.
+        </p>
+
+    </section>
+
+
+    <section class="contact" id="contact">
+
+        <div class="contact-text">
+
+            <div class="student">05 / CONTACT</div>
+
+            <h2 class="title">
+                Let's Get in <span class="green">Touch.</span>
+            </h2>
+
+            <p>
+                If you have any questions, suggestions or
+                feedback about my website, you can contact me.
+            </p>
+
+            <br>
+
+            <h3 class="green">University</h3>
+            <p>Kardan University</p>
+
+            <h3 class="green">Department</h3>
+            <p>Information Technology</p>
+
+            <h3 class="green">Location</h3>
+            <p>Kabul, Afghanistan</p>
+
+        </div>
+
+
+        <form>
+
+            <h2>Contact Form</h2>
+
+            <label for="name">Full Name</label>
+
+            <input type="text" id="name"
+                   placeholder="Enter your full name" required>
+
+            <label for="email">Email Address</label>
+
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <label for="subject">Subject</label>
+
+            <input type="text" id="subject"
+                   placeholder="Enter your subject" required>
+
+            <label for="message">Your Message</label>
+
+            <textarea id="message" rows="5"
+                      placeholder="Write your message here..."
+                      required></textarea>
+
+            <button type="submit">Send Message &rarr;</button>
+
+            <p style="color: rgb(180, 185, 180); font-size: 13px;">
+            
+            </p>
+
         </form>
-        <div class="examples" aria-label="اجرای یک فرمان">
-          <button type="button" data-command="ساعت چند است؟">ساعت</button>
-          <button type="button" data-command="ماشین حساب را باز کن">ماشین‌حساب</button>
-          <button type="button" data-command="دفترچه را باز کن">نوت‌پد</button>
-        </div>
-        <div class="reply">
-          <h3>پاسخ جارویس</h3>
-          <div aria-live="polite" aria-atomic="true">
-            <p id="last" dir="auto" hidden></p>
-            <p id="reply">آماده‌ام. اولین فرمانت را امتحان کن.</p>
-          </div>
-        </div>
-      </section>
 
-      <section class="panel voice-panel" id="voice-panel" aria-labelledby="voice-title">
-        <h2 id="voice-title">فرمان صوتی</h2>
-        <div class="signal" aria-hidden="true">
-          <svg viewBox="0 0 260 67" preserveAspectRatio="xMidYMid meet">
-            <path class="baseline" d="M3 34h254"/>
-            <path class="wave" d="M20 32v4m7-6v8m7-10v12m7-14v16m7-12v8m7-17v26m7-32v38m7-28v18m7-15v12m7-23v34m7-41v48m7-32v16m7-13v10m7-25v40m7-49v58m7-41v24m7-19v14m7-25v36m7-44v52m7-36v20m7-16v12m7-22v32m7-39v46m7-32v18m7-14v10m7-16v22m7-18v14m7-12v10m7-8v6m7-5v4m7-4v4"/>
-          </svg>
+    </section>
+
+
+    <footer>
+
+        <div class="logo">
+            <span class="green">&lt;/&gt;</span> My IT Journey
         </div>
-        <button type="button" id="mic" class="mic" disabled>فرمان صوتی</button>
-        <progress id="progress" max="100" value="0" hidden aria-label="پیشرفت دانلود"></progress>
-        <p id="voice-note" aria-live="polite">در حال بررسی بستهٔ صدا…</p>
-      </section>
-    </div>
-  </main>
+
+        <p>
+            &copy; 2026 Designed by
+            <span class="green">Jamshid Sabwoon Khan</span>
+        </p>
+
+        <a href="#home">Back to Top &uarr;</a>
+
+    </footer>
+
 </body>
 </html>
