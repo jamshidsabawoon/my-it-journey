@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fa-AF" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="jarvis-key" content="__JARVIS_KEY__">
+  <title>JARVIS | دستیار جمشید</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="desk">
+    <header class="topbar">
+      <div class="brand" dir="ltr">
+        <svg width="25" height="27" viewBox="0 0 25 27" aria-hidden="true"><path d="M2 12v4m5-9v13m5-18v23m5-18v13m5-9v4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span>JARVIS</span>
+      </div>
+      <button type="button" class="exit" id="exit">خروج از جارویس</button>
+    </header>
+
+    <div class="headline">
+      <div class="local"><i aria-hidden="true"></i> روی این کمپیوتر</div>
+      <h1>سلام جمشید<span>.</span></h1>
+      <p>فرمانت را بنویس یا با میکروفون بگو.</p>
+    </div>
+
+    <div class="workspace">
+      <section class="panel text-panel" aria-labelledby="text-title">
+        <h2 id="text-title">فرمان نوشتاری</h2>
+        <form id="form">
+          <label class="sr-only" for="command">فرمان</label>
+          <div class="input-line">
+            <input id="command" dir="auto" maxlength="300" autocomplete="off" placeholder="مثلاً ساعت چند است؟" required>
+            <button type="submit" class="primary" id="run">اجرا</button>
+          </div>
+        </form>
+        <div class="examples" aria-label="اجرای یک فرمان">
+          <button type="button" data-command="ساعت چند است؟">ساعت</button>
+          <button type="button" data-command="ماشین حساب را باز کن">ماشین‌حساب</button>
+          <button type="button" data-command="دفترچه را باز کن">نوت‌پد</button>
+        </div>
+        <div class="reply">
+          <h3>پاسخ جارویس</h3>
+          <div aria-live="polite" aria-atomic="true">
+            <p id="last" dir="auto" hidden></p>
+            <p id="reply">آماده‌ام. اولین فرمانت را امتحان کن.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel voice-panel" id="voice-panel" aria-labelledby="voice-title">
+        <h2 id="voice-title">فرمان صوتی</h2>
+        <div class="signal" aria-hidden="true">
+          <svg viewBox="0 0 260 67" preserveAspectRatio="xMidYMid meet">
+            <path class="baseline" d="M3 34h254"/>
+            <path class="wave" d="M20 32v4m7-6v8m7-10v12m7-14v16m7-12v8m7-17v26m7-32v38m7-28v18m7-15v12m7-23v34m7-41v48m7-32v16m7-13v10m7-25v40m7-49v58m7-41v24m7-19v14m7-25v36m7-44v52m7-36v20m7-16v12m7-22v32m7-39v46m7-32v18m7-14v10m7-16v22m7-18v14m7-12v10m7-8v6m7-5v4m7-4v4"/>
+          </svg>
+        </div>
+        <button type="button" id="mic" class="mic" disabled>فرمان صوتی</button>
+        <progress id="progress" max="100" value="0" hidden aria-label="پیشرفت دانلود"></progress>
+        <p id="voice-note" aria-live="polite">در حال بررسی بستهٔ صدا…</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
